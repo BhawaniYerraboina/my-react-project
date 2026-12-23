@@ -2,6 +2,7 @@ import React from "react";
 import "./App.css";
 
 import Navbar from "./components/Navbar";
+import CareerObjective from "./components/CareerObjective";
 import Profile from "./components/Profile";
 import Education from "./components/Education";
 import Skills from "./components/Skills";
@@ -41,22 +42,29 @@ function App() {
           <div className="welcome-avatar">BY</div>
         </section>
 
+        {/* Career Objective */}
+        <CareerObjective />
+
+        {/* Dashboard Statistics */}
         <section className="stats-grid">
           <div className="stat-card">
             <span className="stat-icon">🎓</span>
             <h2>9.63</h2>
             <p>Current CGPA</p>
           </div>
+
           <div className="stat-card">
             <span className="stat-icon">💻</span>
             <h2>8+</h2>
             <p>Technical Skills</p>
           </div>
+
           <div className="stat-card">
             <span className="stat-icon">🚀</span>
             <h2>3</h2>
             <p>Projects</p>
           </div>
+
           <div className="stat-card">
             <span className="stat-icon">📜</span>
             <h2>5</h2>
@@ -64,6 +72,7 @@ function App() {
           </div>
         </section>
 
+        {/* Dashboard Components */}
         <Profile />
         <Education />
         <Skills />

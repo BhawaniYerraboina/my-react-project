@@ -1,4 +1,3 @@
-
 function Profile() {
   return (
     <section id="profile" className="dashboard-section">
@@ -42,17 +41,6 @@ function Profile() {
             <span>Problem Solving</span>
             <span>Adaptability</span>
           </div>
-        </div>
-
-        <div className="profile-extra-card career-objective">
-          <h3>Career Objective</h3>
-          <p>
-            To become a skilled software developer and explore
-            Artificial Intelligence and Machine Learning. I aim
-            to continuously improve my technical knowledge,
-            develop practical skills and build meaningful
-            technology solutions.
-          </p>
         </div>
       </div>
     </section>

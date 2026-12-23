@@ -608,7 +608,24 @@ body {
     align-items: flex-start;
   }
 
-  .dashboard-footer {
-    flex-direction: column;
-  }
+  
+}.dashboard-footer {
+  text-align: center;
+  width: 100%;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.certification-card .primary-button {
+  color: #17212b !important;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
 }

@@ -1,29 +1,28 @@
-
 const certifications = [
   {
-    name: "Operating Systems Basics",
-    provider: "Cisco Networking Academy",
-    link: "https://www.netacad.com/courses/operating-systems-basics?courseLang=en-US",
+    title: "Operating Systems Basics",
+    issuer: "Cisco Networking Academy",
+    file: "/certificates/operating-systems-basics.pdf",
   },
   {
-    name: "Linux Unhatched",
-    provider: "Cisco Networking Academy",
-    link: "https://www.netacad.com/courses/linux-unhatched?courseLang=en-US",
+    title: "Linux Unhatched",
+    issuer: "Cisco Networking Academy",
+    file: "/certificates/linux-unhatched.pdf",
   },
   {
-    name: "Exploratory Data Analysis",
-    provider: "Accenture",
-    link: "https://www.futureskillsprime.in/course/exploratory-data-analysis/",
+    title: "Exploratory Data Analysis",
+    issuer: "FutureSkills Prime - Nasscom",
+    file: "/certificates/exploratory-data-analysis.pdf",
   },
   {
-    name: "Acquiring Data",
-    provider: "Accenture",
-    link: "https://www.futureskillsprime.in/artificial-intelligence-and-machine-learning/acquiring-data/",
+    title: "Acquiring Data",
+    issuer: "FutureSkills Prime - Nasscom",
+    file: "/certificates/acquiring-data.pdf",
   },
   {
-    name: "Data Processing and Visualisation",
-    provider: "Accenture",
-    link: "https://www.futureskillsprime.in/course/data-processing-and-visualisation/",
+    title: "Data Processing and Visualisation",
+    issuer: "FutureSkills Prime - Nasscom",
+    file: "/certificates/data-processing-and-visualisation.pdf",
   },
 ];
 
@@ -31,26 +30,24 @@ function Certifications() {
   return (
     <section id="certifications" className="dashboard-section">
       <div className="section-heading">
-        <p>COURSES AND LEARNING</p>
+        <p>MY LEARNING JOURNEY</p>
         <h2>Certifications</h2>
       </div>
 
-      <div className="certifications-list">
-        {certifications.map((certificate, index) => (
+      <div className="certifications-grid">
+        {certifications.map((certification, index) => (
           <div className="certification-card" key={index}>
-            <div className="certificate-icon">📜</div>
-
-            <div>
-              <h3>{certificate.name}</h3>
-              <p>{certificate.provider}</p>
-            </div>
+            <span>✦</span>
+            <h3>{certification.title}</h3>
+            <p>{certification.issuer}</p>
 
             <a
-              href={certificate.link}
+              href={certification.file}
               target="_blank"
               rel="noreferrer"
+              className="primary-button"
             >
-              View Course ↗
+              View Certificate ↗
             </a>
           </div>
         ))}
